@@ -733,3 +733,31 @@ ggplot(cell_ratios, aes(x = sample, y = percentage, fill = celltype)) +
     axis.text.x = element_text(angle = 45, hjust = 1)
   )
 ```
+
+
+
+### Cell to cell interactions
+
+- We will need to install Liana and its dependencies 
+
+```r
+if (!requireNamespace("remotes", quietly = TRUE)) {
+    install.packages("remotes")
+}
+
+remotes::install_github("saezlab/liana")
+
+if (!requireNamespace("BiocManager", quietly = TRUE)) {
+    install.packages("BiocManager")
+}
+
+BiocManager::install(
+    "sparseMatrixStats",
+    ask = FALSE,
+    update = FALSE
+)
+```
+and then 
+
+
+
